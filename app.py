@@ -46,7 +46,7 @@ interface = gr.Interface(
         gr.Slider(minimum=100, maximum=5000, value=1500, step=100, label="Monthly Subscription Spend (₹)")
     ],
     outputs=gr.Textbox(label="AI Risk Assessment Report"),
-    title="🛡️ Startup Customer Churn Predictor AI",
+    title="🛡️ Startup Customer Churn Predictor AI with soham",
     description="Analyze user engagement metrics to predict churn probability and flag high-risk accounts instantly."
 )
 
